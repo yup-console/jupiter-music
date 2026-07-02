@@ -17,13 +17,13 @@ git clone https://github.com/yup-console/jupiter-music
 cd jupiter-music
 npm install
 
-Configure everything inside:
+- Configure everything inside:
 
 src/config.js
 
-Start the bot:
+- Start the bot:
 
-npm start
+node index.js
 
 # 🌐 Website
 

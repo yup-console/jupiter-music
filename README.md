@@ -13,17 +13,13 @@ A fast and modern Discord music bot built with Node.js v20+, Components v2, and 
 
 # 🚀 Setup
 
-git clone https://github.com/yup-console/jupiter-music
-cd jupiter-music
-npm install
-
+- git clone https://github.com/yup-console/jupiter-music
+- cd jupiter-music
+- npm install
 - Configure everything inside:
-
-src/config.js
-
+- src/config.js
 - Start the bot:
-
-node index.js
+- node index.js
 
 # 🌐 Website
 

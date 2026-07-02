@@ -2,7 +2,7 @@
 
 A fast and modern Discord music bot built with Node.js v20+, Components v2, and Lavalink v4.
 
-✨ Features
+# ✨ Features
 
 - Prefix commands
 - Fast audio playback
@@ -11,9 +11,9 @@ A fast and modern Discord music bot built with Node.js v20+, Components v2, and 
 - Lavalink v4 support
 - Components v2 support
 
-🚀 Setup
+# 🚀 Setup
 
-git clone https://github.com/yup-console/jupiter-music.git
+git clone https://github.com/yup-console/jupiter-music
 cd jupiter-music
 npm install
 
@@ -25,17 +25,17 @@ Start the bot:
 
 npm start
 
-🌐 Website
+# 🌐 Website
 
-Frontend/dashboard can be used with:
+For bot landing page can use:
 
-"github.com" (https://reference-url-citation.invalid/0)
+https://github.com/yup-console/jupiter-web
 
 🛠️ Requirements
 
 - Node.js v20+
 - Lavalink v4
 
-⭐
+# ⭐
 
 If you like the project, leave a star on GitHub.
